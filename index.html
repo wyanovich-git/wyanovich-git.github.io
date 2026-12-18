@@ -304,7 +304,7 @@ function init() {
     box.appendChild(renderer.domElement);
     const scene = new THREE.Scene();
     geo.computeVertexNormals(); geo.center();
-    geo.rotateX(-Math.PI / 2); // CAD files are Z-up, three.js is Y-up
+    // this STL was exported Y-up (SolidWorks), same as three.js, so no rotation
     geo.computeBoundingSphere();
     const r = geo.boundingSphere.radius;
     const mesh = new THREE.Mesh(geo, new THREE.MeshStandardMaterial({ color: 0x9a5a3c, roughness: .65, metalness: .05 }));
