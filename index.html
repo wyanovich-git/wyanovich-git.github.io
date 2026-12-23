@@ -129,6 +129,11 @@ section{padding:70px 0;border-top:1px solid var(--line)}
 .card .body{padding:18px 20px}
 .card h3{font-size:17px}
 .grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.dwg figure{border:1px solid var(--line2);background:var(--panel)}
+.dwg a{display:block;border:0;background:#fff;padding:10px}
+.dwg img{display:block;width:100%;aspect-ratio:1.3;object-fit:contain}
+.dwg figcaption{padding:12px 16px;font:12px var(--mono);color:var(--muted);border-top:1px solid var(--line2)}
+.dwg figcaption b{display:block;font:600 15px var(--sans);color:var(--accent);margin-bottom:2px}
 .spec{border:1px solid var(--line2);background:var(--panel);padding:22px 24px}
 .spec h4{font:12px var(--mono);color:var(--dim);text-transform:uppercase;letter-spacing:.08em;margin-bottom:12px}
 .spec dl{display:grid;grid-template-columns:140px 1fr;gap:8px 14px;font-size:14.5px}
@@ -148,7 +153,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:20px;
 <body>
 <nav><div class="wrap">
   <div class="id">~/<b>wolfgang-yanovich</b></div>
-  <ul><li><a href="#work">work</a></li><li><a href="#other">projects</a></li><li><a href="#about">about</a></li><li><a href="#contact">contact</a></li></ul>
+  <ul><li><a href="#work">work</a></li><li><a href="#other">projects</a></li><li><a href="#drawings">drawings</a></li><li><a href="#about">about</a></li><li><a href="#contact">contact</a></li></ul>
 </div></nav>
 
 <header><div class="wrap hero">
@@ -260,11 +265,48 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:20px;
         <div class="tags"><span>Statics</span><span>Buckling</span><span>Materials testing</span><span>LaTeX</span></div>
       </div>
     </article>
+    <article class="proj" style="margin:0">
+      <div class="fig" style="background:#fff">
+        <img src="assets/reel-assembly.png" alt="Assembly drawing of the fishing reel in four views" loading="lazy" style="object-fit:contain;padding:14px 14px 32px"><span class="cap">FIG. 6 · full assembly</span></div>
+      <div class="body">
+        <div class="top"><span>ENME272 · CAD</span><span>SPRING 2026</span></div>
+        <h3>Fishing reel assembly</h3>
+        <div class="role">5-person group project · SolidWorks</div>
+        <p>A spinning reel modeled as one complete assembly. Each of us modeled a share of the parts, and I put together the full assembly on my own from everyone’s parts. It was a CAD project, so we didn’t build the reel.</p>
+        <ul>
+          <li>The parts I modeled include the spool, handle, handle bar and front knob, plus the spool support gear with a teammate</li>
+          <li>Used section and detail views where the outside views couldn’t show the geometry, like the stepped bore of the spool and the gear teeth</li>
+        </ul>
+        <div class="tags"><span>SolidWorks</span><span>Assemblies</span><span>Engineering drawings</span></div>
+      </div>
+    </article>
+  </div>
+</div></section>
+
+<section id="drawings"><div class="wrap">
+  <div class="sec-h"><span class="n">03</span><h2>Engineering drawings</h2><span class="rule"></span></div>
+  <div class="grid2 dwg">
+    <figure><a href="assets/otv-assembly-drawing.jpg" target="_blank" rel="noopener"><img src="assets/otv-assembly-drawing.jpg" alt="Assembly drawing of the over-terrain vehicle with front, top, side and isometric views and overall dimensions" loading="lazy"></a>
+      <figcaption><b>Over-terrain vehicle, full assembly</b>ENES100 · Fusion 360 · dimensions in mm</figcaption></figure>
+    <figure><a href="assets/phone-stand-views.jpg" target="_blank" rel="noopener"><img src="assets/phone-stand-views.jpg" alt="Dimensioned top, front, side and isometric views of the phone stand" loading="lazy"></a>
+      <figcaption><b>Sub-20 g phone stand</b>ENME272 · SolidWorks · dimensions in mm</figcaption></figure>
+    <figure><a href="assets/reel-spool.png" target="_blank" rel="noopener"><img src="assets/reel-spool.png" alt="Dimensioned drawing of the reel spool with a full section view" loading="lazy"></a>
+      <figcaption><b>Fishing reel spool</b>ENME272 · SolidWorks · inches</figcaption></figure>
+    <figure><a href="assets/reel-handle.png" target="_blank" rel="noopener"><img src="assets/reel-handle.png" alt="Dimensioned drawing of the reel handle" loading="lazy"></a>
+      <figcaption><b>Fishing reel handle</b>ENME272 · SolidWorks · inches</figcaption></figure>
+    <figure><a href="assets/reel-handle-bar.png" target="_blank" rel="noopener"><img src="assets/reel-handle-bar.png" alt="Dimensioned drawing of the curved handle bar of the reel" loading="lazy"></a>
+      <figcaption><b>Fishing reel handle bar</b>ENME272 · SolidWorks · inches</figcaption></figure>
+    <figure><a href="assets/reel-knob.png" target="_blank" rel="noopener"><img src="assets/reel-knob.png" alt="Dimensioned drawing of the front knob of the reel" loading="lazy"></a>
+      <figcaption><b>Fishing reel front knob</b>ENME272 · SolidWorks · inches</figcaption></figure>
+    <figure><a href="assets/reel-gear.png" target="_blank" rel="noopener"><img src="assets/reel-gear.png" alt="Dimensioned drawing of the 18-tooth spool support gear with a tooth detail view" loading="lazy"></a>
+      <figcaption><b>Fishing reel spool support gear</b>ENME272 · SolidWorks · inches · with a teammate</figcaption></figure>
+    <figure><a href="assets/support-block.png" target="_blank" rel="noopener"><img src="assets/support-block.png" alt="Dimensioned drawing of a ribbed support block in four views" loading="lazy"></a>
+      <figcaption><b>Support block</b>ENME272 exercise · SolidWorks · dimensions in mm</figcaption></figure>
   </div>
 </div></section>
 
 <section id="about"><div class="wrap">
-  <div class="sec-h"><span class="n">03</span><h2>Specs</h2><span class="rule"></span></div>
+  <div class="sec-h"><span class="n">04</span><h2>Specs</h2><span class="rule"></span></div>
   <div class="grid2">
     <div class="spec"><h4>// education</h4><dl>
       <dt>school</dt><dd>University of Maryland, College Park</dd>
